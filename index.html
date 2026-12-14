@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whac-A-Mole</title>
+  <link rel="icon" href="images/mole.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Whac-A-Mole</h1>
+
+    <nav class="menu">
+      <button type="button" id="game-button" class="menu-button active">Game</button>
+      <button type="button" id="scores-button" class="menu-button">High scores</button>
+      <button type="button" id="profile-button" class="menu-button">Profile</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="game-section">
+      <div class="stats">
+        <p>Time: <span id="time-left">15</span></p>
+        <p>Hits: <span id="hits">0</span></p>
+        <p>Misses: <span id="misses">0</span></p>
+      </div>
+
+      <div id="board" class="board"></div>
+
+      <button type="button" id="start-button" class="start-button">Start game</button>
+    </section>
+
+    <section id="scores-section" class="hidden">
+      <h2>High scores</h2>
+      <ol id="score-list" class="score-list"></ol>
+      <p id="no-scores">No scores yet. Play a game first!</p>
+    </section>
+
+    <section id="profile-section" class="hidden">
+      <h2>Profile</h2>
+      <form id="profile-form" class="profile-form">
+        <label for="name-input">Your name</label>
+        <input type="text" id="name-input">
+        <button type="submit">Save name</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
